@@ -1,0 +1,10 @@
+# Arduino build artifacts
+*.hex
+*.elf
+*.bin
+build/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
